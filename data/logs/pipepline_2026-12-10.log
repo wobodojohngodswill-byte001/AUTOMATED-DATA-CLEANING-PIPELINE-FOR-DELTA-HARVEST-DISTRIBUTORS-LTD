@@ -1,0 +1,31 @@
+[2026-12-10 05:45:58]found21 new file(s)
+[2026-12-10 05:46:53]found21 new file(s)
+[2026-12-10 13:33:08]found21 new file(s)
+[2026-12-10 13:34:35]found21 new file(s)
+[2026-12-10 13:40:28]found21 new file(s)
+[2026-12-10 13:44:05]Rows before removing missing values 22 and Rows after 21
+[2026-12-10 13:44:05]Rows before removing missing values 24 and Rows after 19
+[2026-12-10 13:44:05]Rows before removing missing values 14 and Rows after 13
+[2026-12-10 13:44:05]Rows before removing missing values 16 and Rows after 15
+[2026-12-10 13:44:05]Rows before removing missing values 13 and Rows after 12
+[2026-12-10 13:44:05]Rows before removing missing values 22 and Rows after 19
+[2026-12-10 13:44:05]Rows before removing missing values 13 and Rows after 12
+[2026-12-10 13:44:05]Rows before removing missing values 12 and Rows after 11
+[2026-12-10 13:44:05]Rows before removing missing values 12 and Rows after 11
+[2026-12-10 13:44:05]Rows before removing missing values 16 and Rows after 14
+[2026-12-10 13:44:05]Rows before removing missing values 17 and Rows after 15
+[2026-12-10 13:44:05]Rows before removing missing values 15 and Rows after 14
+[2026-12-10 13:44:05]Rows before removing missing values 13 and Rows after 13
+[2026-12-10 13:44:05]Rows before removing missing values 24 and Rows after 20
+[2026-12-10 13:44:05]Rows before removing missing values 13 and Rows after 12
+[2026-12-10 13:44:05]Rows before removing missing values 12 and Rows after 11
+[2026-12-10 13:44:05]Rows before removing missing values 15 and Rows after 12
+[2026-12-10 13:44:05]Rows before removing missing values 16 and Rows after 16
+[2026-12-10 13:44:05]Rows before removing missing values 21 and Rows after 19
+[2026-12-10 13:44:05]Rows before removing missing values 23 and Rows after 21
+[2026-12-10 13:44:05]Rows before removing missing values 20 and Rows after 18
+[2026-12-10 13:45:34]Cleaned Data has been saved
+[2026-12-10 13:45:49]We removed 9 duplicate rows
+[2026-12-10 13:45:49]Master data saved
+[2026-12-10 13:46:09]Clean Pipe completed successfully
+[2026-12-10 13:46:09]Total master records: 309
